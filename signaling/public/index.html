@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Browser → Worker (WebRTC)</title>
+</head>
+<body>
+  <h1>Browser → Worker (WebRTC)</h1>
+  <label>Sala:</label>
+  <input id="room" value="demo" />
+  <button id="start">Start</button>
+
+  <h3>Local</h3>
+  <video id="local" autoplay playsinline muted style="width:480px;background:#111"></video>
+
+  <h3>Remoto (procesado)</h3>
+  <video id="remote" autoplay playsinline style="width:480px;background:#111"></video>
+
+  <pre id="log"></pre>
+
+  <script src="./client.js"></script>
+</body>
+</html>

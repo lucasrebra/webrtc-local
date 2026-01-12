@@ -1,0 +1,17 @@
+services:
+  signaling:
+    image: node:20-alpine
+    working_dir: /app
+    volumes:
+      - ./signaling:/app
+    command: sh -c "npm install && node server.js"
+    ports:
+      - "3000:3000"
+
+  worker:
+    build: ./worker
+    environment:
+      - SIGNALING_URL=ws://signaling:3000
+      - ROOM_ID=demo
+    depends_on:
+      - signaling

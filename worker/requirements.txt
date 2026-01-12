@@ -1,0 +1,7 @@
+aiortc==1.8.0
+aiohttp==3.9.5
+av==11.0.0
+opencv-python==4.10.0.84
+numpy==1.26.4
+ultralytics==8.2.103
+websockets==12.0
